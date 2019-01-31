@@ -30,7 +30,7 @@ To any problems see readme.md on https://github.com/eclipse/paho.mqtt.cpp.
 git clone https://github.com/FragJage/MqttOwfs
 cd MqttOwfs
 git submodule init
-git submodule foreach git pull
+git submodule update --init
 cmake . -G"Unix Makefiles"
 make
 ```
