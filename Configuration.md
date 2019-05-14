@@ -29,8 +29,22 @@ function=
 [0589454659845/temperature9]
 displayname = TemperatureSalon
 round = 1
-```
 
+[0100A00124DA00/ispresent]
+    displayname = door
+    refreshinterval = 1
+    uncachedread = true
+	
+ 
+
+```
+## new features
+
+ - You can specify a specific refresh interval for a device with refreshinterval in device section.
+    To force uncached read for a device, add uncachedread = true in device section.
+    To verify if a device existing, create a device with /ispresent in title section, for example : see config is present
+	
+	
 ## owfs section
  - `server` to define owfs server ip address (default 127.0.0.1).
  - `port` to define owfs server port TCP (default 4304).
